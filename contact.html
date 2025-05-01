@@ -6,7 +6,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AK Salon Website</title>
+    <title>Glamorous Beauty</title>
 
     <!-- adding css  -->
     <link rel="stylesheet" href="./css/style.css">
@@ -23,7 +23,7 @@
 <body>
 
     <header>
-        <a href="#" class="logo">AK Beauty Salon</a>
+        <a href="#" class="logo">Welcome to Glamorous Beauty</a>
         <div class="menuToggle"></div>
         <nav>
             <ul>
@@ -32,7 +32,7 @@
                 <li><a href="./services.html">Services</a></li>
                 <li><a href="./protfolio.html">protfolio</a></li>
                 <li><a href="./contact.html">Contact</a></li>
-                <li><a href="#" id="NavNum">+91 3859023453</a></li>
+                <li><a href="#" id="NavNum">+91-8099866805</a></li>
             </ul>
         </nav>
     </header>
@@ -51,39 +51,56 @@
     <!-- second section  -->
     <section class="FormMap">
         <div class="form">
-            <div class="f-head">Get In Touch</div>
-            <div class="f-para">Lorem ipsum dolor sit amet, elit. Explicabo?</div>
+            <div class="f-head">Book Appointment</div>
+            <div class="f-para">
+                Contact us today for bookings, inquiries, or personalized beauty consultations! 💕</div>
 
-            <form action="#">
-                <input type="text" name="" id="" placeholder="Name" required>
-                <input type="number" name="" id="" placeholder="Number" required>
-                <input type="email" name="" id="" placeholder="Email" required>
-                <select name="#" id="">
-                    <option value="#" disabled>Select Services</option>
-                    <option value="#">Clean Nail Art</option>
-                    <option value="#">Hair Styling</option>
-                    <option value="#">Full Body Massage</option>
-                </select>
-                <textarea name="" id="" cols="30" rows="10" placeholder="Message"></textarea>
-                <button type="submit">Send Request</button>
-            </form>
+
+                 <form action="insert.php" method="post" id="appointmentForm">
+                    
+                
+                        <input type="text" name="name" id="name" placeholder="Name" required>
+                        <input type="number" name="number" id="number" placeholder="Number" required>
+                        <input type="email" name="email" id="email" placeholder="Email" required>
+                        <input type="date" name="date" id="date" required>
+                        <input type="time" name="time" id="time" required>
+                    
+                        <select name="select" id="select" required>
+                            <option value="" disabled selected>Select Services</option>
+                            <option value="Clean Nail Art">Clean Nail Art</option>
+                            <option value="Hair Styling">Hair Styling</option>
+                            <option value="Full Body Massage">Full Body Massage</option>
+                        </select>
+                    
+                        <textarea name="message" id="message" cols="10" rows="10" placeholder="Message"></textarea>
+                        <button type="submit">Book Now</button>
+                    </form>
+                    
+
         </div>
 
-        <div class="map">
+        <div cla494151690352858ss="map">
             <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.5149208586167!2d77.08639887464352!3d28.494151690352858!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d193845155555%3A0x60d85750634bd7b2!2sGoogle%20DLF%20Tower%208C!5e0!3m2!1sen!2sin!4v1691352060091!5m2!1sen!2sin"
-                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241316.2289725881!2d72.7
+                 1412695097185!3d19.08280670432109!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c630664
+                 4edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1743964333718!5m2!1sen!2si
+                 n" width="1000" height="800" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer
+                 -when-downgrade">
+                </iframe>
         </div>
     </section>
 
     <div class="beforefooter">
         <div class="box">
-            <div class="logo">Ak Beauty Salon</div>
-            <div class="bf-text">AnmolKeCode</div>
-            <p class="para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum ipsam sit magni et
-                consequatur, tenetur ab doloremque totam necessitatibus inventore optio qui? Inventore vel quibusdam
-                exercitationem, nulla asperiores fugiat totam!</p>
+            <div class="logo">Glamorous Beauty</div> 
+            <div class="bf-text">Professional Parlor Services </div>
+            <p class="para">We offer expert beauty treatments, including bridal and party makeup, skincare, hair styling, manicures,
+                 pedicures, and spa therapies. 
+                 These services enhance beauty, boost confidence, and provide relaxation, catering to diverse client needs
+                  for special occasions and daily care.
+
+
+            </p>
 
             <div class="bf-text">Subscribe For Offers</div>
 
@@ -115,32 +132,38 @@
         <div class="box">
             <div class="bf-text">Say Hi! </div>
             <ul class="SayHi">
-                <li><a href="./index.html">info@example.com</a></li>
+                <li><a href="./index.html">glamorousbeauty@example.com</a></li>
                 <li><a href="./about.html">contact@example.com</a></li>
             </ul>
 
             <div class="bf-text">Call Us</div>
             <ul class="SayHi">
-                <li>Phone :+1 2334325532</li>
-                <li>Toll Free:+1 2334325532</li>
+                <li>Phone : +91-8099866805</li>
+                <li>Toll Free : +91-9456178312</li>
             </ul>
 
             <div class="bf-text">Find Us</div>
 
             <div class="address">
-                123 Fifth Avenue, Opp Hut, New York, USA
+                123 MG Road, Opp Metro Station, Mumbai, Maharashtra, India - 400001
             </div>
 
         </div>
     </div>
 
+    <!-- footer  -->
 
     <footer>
-        <div class="fbox">Copyright &copy; 2023 AK Beauty Salon</div>
-        <div class="fbox">Powered By AK Beauty Salon</div>
+        <div class="fbox">Copyright &copy; 2025 Glamorous Beauty Parlor</div>
+        <div class="fbox">Powered By Glamorous Beauty Parlor</div>
     </footer>
 
+
+
+
     <script src="./js/script.js"></script>
+
+    <script src="server.js"></script>
 </body>
 
 </html>

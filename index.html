@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AK Salon Website</title>
+    <title>Glamorous Beauty</title>
 
     <!-- adding css  -->
     <link rel="stylesheet" href="./css/style.css">
@@ -19,7 +19,7 @@
 <body>
 
     <header>
-        <a href="#" class="logo">AK Beauty Salon</a>
+        <a href="#" class="logo">Glamorous Beauty</a>
         <div class="menuToggle"></div>
         <nav>
             <ul>
@@ -28,27 +28,69 @@
                 <li><a href="./services.html">Services</a></li>
                 <li><a href="./protfolio.html">protfolio</a></li>
                 <li><a href="./contact.html">Contact</a></li>
-                <li><a href="#" id="NavNum">+91 3859023453</a></li>
+                <li><a href="./admin-dashboard.php">Admin</a></li>
+
+                
+                
+
+                <li><a href="#" id="NavNum">+91-8099866805</a></li>
             </ul>
         </nav>
     </header>
 
 
+
+
+
+
+<!-- 
+
+    
+
+    <?php session_start(); ?>
+    <header>
+        <a href="#" class="logo">Glamorous Beauty</a>
+        <nav>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <?php if (isset($_SESSION['user'])): ?>
+                    <li><a href="dashboard.php">Hi, <?php echo htmlspecialchars($_SESSION['user']); ?></a></li>
+                    <li><a href="logout.php">Logout</a></li>
+                <?php else: ?>
+                    <li><a href="login.html">Login</a></li>
+                <?php endif; ?>
+            </ul>
+        </nav>
+    </header> -->
+    
+
+
     <section class="sectionFirst">
         <div class="frontPage">
-            <div class="address">123, Central Square, New York</div>
-            <h2 class="heading">AK Beauty Salon</h2>
-            <p class="para">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Atque totam aliquid eaque, quaerat
-                obcaecati enim placeat earum qui illum distinctio!</p>
+            
+            <h2 class="heading">Welcome to Glamorous Beauty! ✨</h2>
+            <p class="para">Your ultimate destination for top beauty services, expert tips, and effortless salon bookings. Discover the latest trends, connect with professionals, and enhance your beauty—all in one place. Experience luxury and convenience with Glamorous Beauty today! 💄💅</p>
+            
+            
             <div class="btn">
-                <a href="#">Get Gorgeous</a>
-                <a href="#">Contact Now</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
             </div>
+            
+            
         </div>
 
+        
         <!-- transparent Img -->
+        
         <section class="transform-img">
             <img src="./img/background180.svg" alt="">
+        </section>
+    </section>
+
+    </section>
+            
         </section>
     </section>
 
@@ -56,9 +98,10 @@
     <!-- section second  -->
     <section class="sectionSecond">
         <div class="fourIMG">
-            <img src="./img/home-model1.jpg" alt="">
-            <img src="./img/home-model2.jpg" alt="">
-            <img src="./img/home-model3.jpg" alt="">
+
+            <img src="./img/download.jpg" alt="New description">
+            <img src="./img/rr.jpg" alt="New description">
+            <img src="./img/10+ Incredible Bridal Makeup Artists In Chandigarh – Bookmark It! - SetMyWed.jpg" alt="New description">
             <img src="./img/home-model4.jpg" alt="">
         </div>
 
@@ -66,9 +109,11 @@
         <div class="textInfo">
             <div class="greet">Welcome To</div>
             <h2 class="title">My Beauty Studio</h2>
-            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla aut odio vitae. Voluptatibus
-                deleniti at ullam error, voluptates pariatur quibusdam! Corporis corrupti in molestias consequuntur
-                dolorum eligendi vel animi suscipit!</p>
+            <p class="para"> Where beauty meets perfection! Get expert services, trendy makeovers, and seamless salon bookings, all in one place. Glow with confidence! 💖✨
+
+
+
+            </p>
 
             <a href="#" class="btn">Know More</a>
         </div>
@@ -82,19 +127,32 @@
         <div class="servicesBox">
             <div class="box">
                 <h2>Weddings Makeup</h2>
-                <p>A little detail about the services you've mentioned aboved. Tell them what you do</p>
+                <p>Your wedding day is special, and we make sure you look breathtaking! Our expert makeup artists craft flawless bridal looks, whether classic, HD, airbrush, or glamorous. We also provide bridesmaid and family makeup services, ensuring everyone looks stunning and picture-perfect for your big day. 💍✨
+
+                </p>
             </div>
             <div class="box">
                 <h2>Party Makeup</h2>
-                <p>A little detail about the services you've mentioned aboved. Tell them what you do</p>
+                <p>
+                    Get party-ready with our expert Party Makeup services! Whether it’s a wedding, birthday, or corporate event, we create stunning looks tailored to your style. From soft glam to bold and dramatic, we use high-quality products for a flawless, long-lasting finish, ensuring you shine at every celebration! ✨💄
+                    
+                    
+
+                </p>
             </div>
             <div class="box">
                 <h2>Fashion Makeup</h2>
-                <p>A little detail about the services you've mentioned aboved. Tell them what you do</p>
+                <p>Shine in the spotlight with our Fashion Makeup services! Perfect for runway shows, editorials, and brand campaigns, we create bold, trendsetting looks that enhance your beauty. Using high-end techniques like airbrush and HD makeup, we ensure flawless, long-lasting results that make you stand out effortlessly! 💄✨
+
+                </p>
             </div>
             <div class="box">
                 <h2>Photo Makeup</h2>
-                <p>A little detail about the services you've mentioned aboved. Tell them what you do</p>
+<p>Look flawless in every shot with our Photo Makeup services! Whether it’s a wedding, portfolio, maternity, or fashion shoot, we create camera-ready looks tailored to you. Using HD and airbrush techniques, we enhance your best features, ensuring a radiant, natural, or dramatic look under any lighting. 📸✨
+
+
+</p>
+                
             </div>
         </div>
     </section>
@@ -111,14 +169,13 @@
             <p>Awesome Monsoon Sale - 25% Off on All Professional Make Up only 5$</p>
         </div>
 
-        <a href="#">BOOK AN APPINTMENT</a>
+        <a href="#appointmentForm">BOOK AN APPINTMENT</a>
     </section>
 
     <!-- transformBox -->
     <div class="transformBox">
         <h2>Priced Beauty Solutions</h2>
-        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore id earum, voluptas consectetur explicabo
-            tempore aut placeat blanditiis dolores dolorum.</p>
+        <p>Priced Beauty Solutions offers high-quality beauty services at competitive rates, ensuring affordability without compromising on excellence.</p>
     </div>
 
     <!-- section five  -->
@@ -127,40 +184,40 @@
             <h2>Hair Cuts</h2>
             <span></span>
             <ul>
-                <li>Women's Haircut <span>$95</span></li>
-                <li>Teen's Haircut <span>$40+</span></li>
-                <li>Stylish Haircut <span>$55</span></li>
-                <li>Children's Haircut <span>$40+</span></li>
+                <li>Women's Haircut <span>₹399+</span></li>
+                <li>Teen's Haircut <span>₹250+ </span></li>
+                <li>Stylish Haircut <span>₹450+</span></li>
+                <li>Children's Haircut <span>₹150+</span></li>
             </ul>
         </div>
         <div class="BeautySolutions">
             <h2>Make Up</h2>
             <span></span>
             <ul>
-                <li>Women's Haircut <span>$95</span></li>
-                <li>Teen's Haircut <span>$40+</span></li>
-                <li>Stylish Haircut <span>$55</span></li>
-                <li>Children's Haircut <span>$40+</span></li>
+                <li>Bridal Makeup  <span>₹5000+</span></li>
+                <li>Party Makeup <span>₹1500+</span></li>
+                <li>Photo Makeup  <span>₹2000+</span></li>
+                <li>Fashion Makeup  <span>₹2500+</span></li>
             </ul>
         </div>
         <div class="BeautySolutions">
             <h2>Hair Color</h2>
             <span></span>
             <ul>
-                <li>Women's Haircut <span>$95</span></li>
-                <li>Teen's Haircut <span>$40+</span></li>
-                <li>Stylish Haircut <span>$55</span></li>
-                <li>Children's Haircut <span>$40+</span></li>
+                <li>Full Hair Color <span>₹500+</span></li>
+                <li>Root Touch-Up <span>₹400+</span></li>
+                <li>Highlights & Lowlights <span>₹1500+</span></li>
+                <li>Gloss & Toner <span>₹800+</span></li>
             </ul>
         </div>
         <div class="BeautySolutions">
             <h2>Skin Care</h2>
             <span></span>
             <ul>
-                <li>Women's Haircut <span>$95</span></li>
-                <li>Teen's Haircut <span>$40+</span></li>
-                <li>Stylish Haircut <span>$55</span></li>
-                <li>Children's Haircut <span>$40+</span></li>
+                <li>Basic Facial <span>₹599+ </span></li>
+                <li>Brightening Facial <span>₹899+ </span></li>
+                <li>Acne Treatment <span>₹799+ </span></li>
+                <li>Gold Facial <span>₹1,199+</span></li>
             </ul>
         </div>
     </section>
@@ -179,19 +236,29 @@
             <i class="fa-solid fa-quote-right"></i>
         </div>
 
-        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. A rem soluta cupiditate, asperiores consectetur
-            voluptate, dolor deleniti assumenda laboriosam quae culpa natus iure eum quidem cum ducimus fugit tempora
-            sint. <small>AnmolKeCode</small></p>
+        <p>
+            Share your experience with us! Your feedback helps us improve and continue providing the best beauty services tailored to your needs. 💖✨
+            
+            
+            
+            
+            
+
+             <small>Glamorous Beauty</small></p>
     </section>
 
     <!-- beforefooter  -->
     <div class="beforefooter">
         <div class="box">
-            <div class="logo">Ak Beauty Salon</div>
-            <div class="bf-text">AnmolKeCode</div>
-            <p class="para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum ipsam sit magni et
-                consequatur, tenetur ab doloremque totam necessitatibus inventore optio qui? Inventore vel quibusdam
-                exercitationem, nulla asperiores fugiat totam!</p>
+            <div class="logo">Glamorous Beauty</div> 
+            <div class="bf-text">Professional Parlor Services </div>
+            <p class="para">We offer expert beauty treatments, including bridal and party makeup, skincare, hair styling, manicures,
+                 pedicures, and spa therapies. 
+                 These services enhance beauty, boost confidence, and provide relaxation, catering to diverse client needs
+                  for special occasions and daily care.
+
+
+            </p>
 
             <div class="bf-text">Subscribe For Offers</div>
 
@@ -223,29 +290,30 @@
         <div class="box">
             <div class="bf-text">Say Hi! </div>
             <ul class="SayHi">
-                <li><a href="./index.html">info@example.com</a></li>
+                <li><a href="./index.html">glamorousbeauty@example.com</a></li>
                 <li><a href="./about.html">contact@example.com</a></li>
             </ul>
 
             <div class="bf-text">Call Us</div>
             <ul class="SayHi">
-                <li>Phone :+1 2334325532</li>
-                <li>Toll Free:+1 2334325532</li>
+                <li>Phone : +91-8099866805</li>
+                <li>Toll Free : +91-9456178312</li>
             </ul>
 
             <div class="bf-text">Find Us</div>
 
             <div class="address">
-                123 Fifth Avenue, Opp Hut, New York, USA
+                123 MG Road, Opp Metro Station, Mumbai, Maharashtra, India - 400001
             </div>
 
         </div>
     </div>
 
     <!-- footer  -->
+
     <footer>
-        <div class="fbox">Copyright &copy; 2023 AK Beauty Salon</div>
-        <div class="fbox">Powered By AK Beauty Salon</div>
+        <div class="fbox">Copyright &copy; 2025 Glamorous Beauty Parlor</div>
+        <div class="fbox">Powered By Glamorous Beauty Parlor</div>
     </footer>
 
 

@@ -1,0 +1,49 @@
+.form-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background: #fbe9f1;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    font-family: sans-serif;
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #e91e63;
+}
+
+.form-container label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.form-container button:hover {
+    background-color: #c2185b;
+}
+
+.form-container p {
+    text-align: center;
+    margin-top: 15px;
+}
